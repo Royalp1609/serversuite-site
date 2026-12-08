@@ -13,6 +13,12 @@ Scheduled backups with automatic rotation, on top of the panel's own backups.
 - Back up now, **lock**, rename, download, restore or delete any backup. Restores across
   Minecraft versions warn you first.
 
+## After a restore
+
+A restore started from this page shows a full-screen progress view and goes to the **console**
+when it finishes. If the server was running before the restore, it's started again; if it was
+stopped, it stays stopped and the console has **Start**.
+
 ## Restores put the mod list back
 
 Every backup Server Suite takes saves the server's mod list with it. When a restore finishes
