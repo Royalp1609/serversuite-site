@@ -22,7 +22,7 @@ sudo chown -R www-data:www-data packages/serversuite
 
 # Point Composer at it, then require it
 sudo -u www-data composer config repositories.serversuite '{"type": "path", "url": "packages/serversuite"}'
-# @rc lets Composer accept release candidates such as 1.0.0-rc.1 as well as stable releases
+# @rc lets Composer accept stable releases (1.0.0) and release candidates
 sudo -u www-data composer require "pterodactyl-serversuite/serversuite:*@rc"
 grep '"version"' vendor/pterodactyl-serversuite/serversuite/composer.json   # check the version
 

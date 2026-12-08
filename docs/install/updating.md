@@ -22,6 +22,7 @@ a hard refresh (Ctrl+Shift+R).
 
 ## Versions
 
-Releases use [Semantic Versioning](https://semver.org/), starting at `1.0.0-rc.1`. Every release
+Releases use [Semantic Versioning](https://semver.org/). The first stable release is `1.0.0`
+(16 December 2026), after release candidates from `1.0.0-rc.1`. Every release
 is on the [Releases page](https://github.com/royalp1609/serversuite-pterodactyl/releases), with
 what changed.

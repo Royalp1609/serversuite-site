@@ -17,6 +17,14 @@ Give a server a friendly address like `play.yourdomain.com`, managed through Clo
   forces it.
 - **When a server is deleted**, its DNS records and its own-domain token go with it.
 
+## Edge mode (one public port)
+
+For hosts that don't want a public port per server. With edge mode on (set by the admin), new
+**Java Minecraft** subdomains point at an edge where [mc-router](https://github.com/itzg/mc-router)
+reads the name players typed and forwards them to the server. Players join with just the name,
+on port 25565. Bedrock and other games keep direct records, because their clients don't send the
+name. See [Admin settings](../admin/settings.md#edge-mode-mc-router).
+
 ## Status cards
 
 Optional and off by default. Switch it on per subdomain for a public page at
