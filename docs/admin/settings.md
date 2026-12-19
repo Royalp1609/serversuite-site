@@ -29,6 +29,28 @@
   page. `SERVERSUITE_STATUS_CARD_CACHE` sets the ping cache in seconds (default 30). The pages are
   limited to 120 requests a minute per IP and can be cached by a CDN.
 
+### Edge mode (mc-router)
+
+Under **Subdomains → Edge mode (mc-router)**: Java Minecraft subdomains join through one public
+port on a hostname router instead of each server's own port.
+
+- **Use the edge for new Java Minecraft subdomains**, the **edge address** the DNS records point
+  at, and the **router API URL(s)**: internal addresses only, one per line for several routers
+  behind one edge address.
+- **Router API key**: the same key as mc-router's `-api-key` (1.57 and later). Stored encrypted.
+  Without a key the router's API has no authentication, so keep it on an internal address and
+  firewall it.
+- **Default backend**: where names without a route go (a lobby or holding server). Optional.
+- **Node addresses**: only needed when a node's allocations use IPs the routers can't reach.
+- **Test the router** checks the URL and key before you save.
+- The panel puts back missing routes every 10 minutes. Subdomains made before edge mode stay
+  direct until you move them with `php artisan serversuite:edge-convert edge` (`--dry-run`
+  first; `direct` moves them back).
+
+Run mc-router with `-routes-config` so routes survive a restart, and raise its
+`-connection-rate-limit` (default 1 connection a second for the whole router). The full setup,
+with a compose file, is in `INSTALL.md` in the backend zip.
+
 ## Notifications
 
 **Default notifications**: Discord webhooks and ntfy topics, and which events go out, for

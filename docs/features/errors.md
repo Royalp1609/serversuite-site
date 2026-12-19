@@ -12,6 +12,9 @@ The warnings and errors in `logs/latest.log`, grouped so repeats show once
   mods.
 - Warnings are hidden until you tick **Show warnings**.
 - Recent **crash reports**, with the suspects crash help finds.
+- **Acknowledge** an error or crash report (one at a time, or **Acknowledge all**) to hide it
+  until it happens again: a group that repeats, a new log after a restart or a newer crash
+  report brings it back. Tick **Show them** to list them again, and **Undo all** makes them new again.
 - Only the end of a very large log is read, so the page stays fast.
 
 ## Crash help

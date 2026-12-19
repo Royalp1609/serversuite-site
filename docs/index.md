@@ -132,6 +132,6 @@ players, subdomains and notifications, as new pages on every server.
     Server Suite for **Pelican** (a native Pelican plugin) and for **Pterodactyl v2** are in
     development. This first public release is for **Pterodactyl 1.x**.
 
-!!! note "Release candidate"
-    Server Suite is at 1.0.0 release candidate. It's tested against real panel installs on every change, but take
+!!! note "1.0.0"
+    Server Suite 1.0.0 is the first stable release. It's tested against real panel installs on every change, but take
     backups and try it on a test server first.
